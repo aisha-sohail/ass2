@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    background: #f8fafb;
+    color: #1e2a38;
+    background-image: url("/travel-image1.jpg"); /* your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+a {
+    text-decoration: none;
+    font-size: 1.6rem;
+}
+
+ul li {
+    list-style: none;
+}
+
+/* -----------------------------------
+          NEW COLORS
+----------------------------------- */
+:root {
+    --primary: #0e9aa7;
+    --primary-dark: #0b7984;
+    --accent: #ff8c42;
+    --dark: #1e2a38;
+    --light: #ffffff;
+}
+
+/* -----------------------------------
+        CONTAINER
+----------------------------------- */
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+}
+
+/* -----------------------------------
+          BUTTONS NEW
+----------------------------------- */
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+/* -----------------------------------
+              HEADER / NAVBAR
+----------------------------------- */
+.header {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+                url('../img/header-image.jpg');
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* NEW NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 1.5rem 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LOGO LEFT */
+.navbar .logo {
+    position: absolute;
+    left: 3rem;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* MENU CENTER */
+.navbar .nav-items {
+    display: flex;
+    gap: 3rem;
+}
+
+.nav-item a {
+    color: #fff;
+    text-transform: uppercase;
+    padding-bottom: .3rem;
+    transition: 0.3s;
+}
+
+.nav-item a:hover {
+    border-bottom: 2px solid #fff;
+}
+
+/* -----------------------------------
+            HEADER CENTER TEXT
+----------------------------------- */
+.header-content {
+    text-align: center;
+    color: #fff;
+    padding: 2rem 3rem;
+    background: rgba(0,0,0,0.35);
+    border-radius: 10px;
+}
+
+.header-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: 0.2rem;
+}
+
+.header-content p {
+    margin-top: 1rem;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+}
+
+/* -----------------------------------
+            SHOWCASE NEW LAYOUT
+----------------------------------- */
+.showcase {
+    padding: 8rem 0;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    align-items: center;
+    background: #fff;
+    border-radius: 15px;
+    padding: 3rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.row img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.row1 { margin-bottom: 8rem; }
+
+.text-box h2 {
+    color: var(--primary);
+}
+
+.text-box p {
+    color: #444;
+}
+
+/* -----------------------------------
+            FEATURES NEW
+----------------------------------- */
+.features {
+    padding: 8rem 0;
+}
+
+.box-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+}
+
+.box {
+    background: var(--light);
+    padding: 3rem;
+    text-align: center;
+    border-radius: 15px;
+    border-bottom: 5px solid var(--primary);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+}
+
+.box h2 {
+    margin-bottom: 1rem;
+    color: var(--primary-dark);
+}
+
+/* -----------------------------------
+            FOOTER NEW
+----------------------------------- */
+.footer {
+    background: var(--dark);
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer i {
+    margin: 2rem;
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+/* -----------------------------------
+          ABOUT PAGE NEW
+----------------------------------- */
+.about {
+    padding: 6rem 0;
+     color: #080808;
+}
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.about-wrapper .left,
+.about-wrapper .right {
+    text-align: left;
+}
+
+.about-wrapper li {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: #080808;
+}
+
+.about-wrapper li::before {
+    content: '✔';
+    color: var(--primary);
+    font-weight: bold;
+    margin-right: 0.8rem;
+}
+
+/* -----------------------------------
+            COUNTERS NEW
+----------------------------------- */
+.counts {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.count-item {
+    text-align: center;
+    background: #fff;
+    padding: 2rem;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.count-item span {
+    font-size: 3rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.count-item p {
+    font-size: 1.6rem;
+    margin-top: 1rem;
+}
+
+/* -----------------------------------
+              CTA NEW
+----------------------------------- */
+.cta-banner {
+    margin-top: 4rem;
+    padding: 3rem;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-line {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.btn-cta {
+    padding: 1rem 3rem;
+    border: 3px solid #fff;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    border-radius: 40px;
+}
+
+/* -----------------------------------
+            CONTACT FORM NEW
+----------------------------------- */
+.contact-form {
+    padding: 6rem 0;
+}
+
+.form-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+}
+
+.company-address,
+.form {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.company-address img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    margin-top: 2rem;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccd7df;
+    border-radius: 8px;
+}
+
+.form-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    border-radius: 50px;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+/* -----------------------------------
+        RESPONSIVE
+----------------------------------- */
+@media (max-width: 768px) {
+    .navbar .logo {
+        position: static;
+        margin-bottom: 1rem;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+    }
+
+    .nav-items {
+        gap: 2rem;
+    }
+
+    .row,
+    .about-wrapper,
+    .box-wrapper,
+    .form-wrapper,
+    .counts {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+}
